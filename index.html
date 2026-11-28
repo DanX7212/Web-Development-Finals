@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="description" content="The portfolio of John Daniel Dungca, a BSIT student and aspiring software developer.">
+  <title>John Daniel Dungca | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="John Daniel Dungca, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="25" cy="25" r="17" stroke="currentColor" stroke-width="3"></circle>
+          <circle cx="25" cy="25" r="9" stroke="currentColor" stroke-width="3"></circle>
+          <circle cx="25" cy="25" r="2.5" fill="currentColor"></circle>
+          <path d="M5 5l15 15M5 5l-1 9 9-1M5 5l9-1-1 9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </span>
+      <span class="brand-copy">
+        <strong>JOHN DANIEL DUNGCA</strong>
+        <span>BSIT 3E · 202411316</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+      <a class="nav-link is-active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#career">Career</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-labelledby="home-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> BSIT STUDENT · ASPIRING DEVELOPER</p>
+        <h1 id="home-title">Hello, I'm <span>John Daniel.</span><br>I build thoughtful<br>digital experiences.</h1>
+        <p class="hero-summary">A third-year Information Technology student passionate about software development, creative design, and turning ideas into useful solutions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Get to know me <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-meta">
+          <span>Based in Olongapo City, Philippines</span>
+          <span class="meta-divider" aria-hidden="true"></span>
+          <span>Gordon College</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="photo-frame">
+          <div class="photo-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none">
+              <circle cx="60" cy="42" r="23" stroke="currentColor" stroke-width="3"></circle>
+              <path d="M20 108c2-24 18-38 40-38s38 14 40 38" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+            </svg>
+            <span>Add your portrait</span>
+            <small>Dungca_2x2.jpg</small>
+          </div>
+          <img class="profile-photo" src="Dungca_2x2.jpg" alt="Portrait of John Daniel Dungca">
+        </div>
+        <div class="floating-card">
+          <span class="floating-icon" aria-hidden="true">✦</span>
+          <span><strong>Curious by nature</strong><small>Always learning, always building</small></span>
+        </div>
+        <span class="visual-caption">DESIGN · CODE · CREATE</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2 id="about-title">A BSIT student with a passion for <span>technology.</span></h2>
+        <p>Software development, debugging, graphic design, and emerging technologies.</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card education-card">
+          <span class="card-icon" aria-hidden="true">⌂</span>
+          <div>
+            <p class="card-label">TERTIARY EDUCATION</p>
+            <h3>Gordon College</h3>
+            <p>Donor Street, East Tapinac<br>Olongapo, 2200</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+          <div>
+            <p class="card-label">THIRD-YEAR BSIT</p>
+            <h3>Preparing for the final year</h3>
+            <p>Being a third-year BSIT student is one of the most pivotal stages of the degree. By now, you have moved past introductory programming and are diving into specialized tracks, heavy system development, and early preparation for your final year.</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="card-icon" aria-hidden="true">✳</span>
+          <div>
+            <p class="card-label">SKILLS &amp; APPROACH</p>
+            <h3>Creative and technical</h3>
+            <p>I bring a well-rounded mix of creative and technical skills, including UI/UX design, prototyping, system and web development, and metadata exploration. Paired with strong communication skills, I thrive in collaborative environments where I can help build intuitive and reliable digital solutions.</p>
+          </div>
+        </article>
+      </div>
+      <div class="about-highlights">
+        <h3>Key Architectural Highlights</h3>
+        <ul>
+          <li><strong>Core Logic &amp; Execution:</strong> Strong foundation in coding and building functional systems from the ground up.</li>
+          <li><strong>Resilience &amp; Troubleshooting:</strong> Methodical approach to debugging, problem-solving, and optimizing code under pressure.</li>
+          <li><strong>User-Centric Design:</strong> Eye for clean, intuitive graphic design and visual presentation.</li>
+          <li><strong>Battle-Tested Experience:</strong> Proven adaptability through hands-on 3rd-year system projects, tight deadlines, and formal capstone/project defenses.</li>
+        </ul>
+      </div>
+      <div class="interest-row" aria-label="Skills and interests">
+        <span>Skills &amp; interests</span>
+        <span class="interest-chip">Software development</span>
+        <span class="interest-chip">UI/UX design</span>
+        <span class="interest-chip">Prototyping</span>
+        <span class="interest-chip">Metadata exploration</span>
+      </div>
+    </section>
+
+    <section class="section career-section" id="career" aria-labelledby="career-title">
+      <div class="career-intro">
+        <p class="eyebrow">WHERE I'M HEADED</p>
+        <h2 id="career-title">Growing into the<br><span>next challenge.</span></h2>
+        <p>I'm building a strong foundation today so I can contribute to meaningful technology projects tomorrow.</p>
+        <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="career-content">
+        <article class="career-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="card-label">2024 — PRESENT</p>
+          <h3>BS Information Technology</h3>
+          <p class="career-place">Gordon College · Olongapo City</p>
+          <p>Developing practical skills through coursework and hands-on projects, with a focus on programming fundamentals, system development, and design.</p>
+        </article>
+        <article class="career-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <p class="card-label">MY APPROACH</p>
+          <h3>Learn. Build. Improve.</h3>
+          <p class="career-place">A work in progress, by design</p>
+          <p>I bring persistence to debugging, an eye for clean visual presentation, and an open mind to every new tool and challenge.</p>
+        </article>
+        <div class="strengths-card">
+          <p class="card-label">STRENGTHS I'M DEVELOPING</p>
+          <div class="strength"><span>Core logic &amp; execution</span><span>01</span></div>
+          <div class="strength"><span>Resilience &amp; debugging</span><span>02</span></div>
+          <div class="strength"><span>User-centered design</span><span>03</span></div>
+          <div class="strength"><span>Collaboration &amp; communication</span><span>04</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h2 id="contact-title">Get in <span>touch.</span></h2>
+          <p>You can reach me through my email address or cellphone number.</p>
+        </div>
+        <div class="contact-details">
+          <a class="contact-detail" href="mailto:your.email@example.com">
+            <span class="contact-detail-icon" aria-hidden="true">✉</span>
+            <span>
+              <span class="contact-detail-label">EMAIL</span>
+              <strong>johndanieldungca21@gmail.com</strong>
+            </span>
+          </a>
+          <div class="contact-detail">
+            <span class="contact-detail-icon" aria-hidden="true">☎</span>
+            <span>
+              <span class="contact-detail-label">CELLPHONE</span>
+              <strong>+63 993 327 2348</strong>
+            </span>
+          </div>
+          <p class="contact-note">See my contact details for more ways to get in touch.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">JD<span>.</span></a>
+    <p>Designed with curiosity by John Daniel Dungca.</p>
+    <a href="#home">Back to top ↑</a>
+    <span class="copyright">© <span id="current-year"></span></span>
+  </footer>
+</body>
+</html>
